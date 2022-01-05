@@ -1,7 +1,6 @@
-Welcome to the Deep-Rock-Save-Transfer wiki!
+Thanks for checking out DRST!
 
 This is a simple program that makes transferring saves between the Xbox PC and Steam versions much simpler. There are a few things you need to do upon downloading:
-
 
 ## First Time Setup
 You need to select this option before the others so the program knows the directory of your save files.
